@@ -12,13 +12,17 @@ Aspiring Software Engineer | Computer Science Student
 
 ---
 
-🛠️ Technical Skills
+🛠️ Tech Stack
 
-Programming Languages
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,c,html,css,js,mysql,git,github,vscode" />
+</p>Currently Learning
 
-- Python
-- Java
-- C
+- Advanced Java
+- python 
+- Data Structures and Algorithms
+- Full Stack Development
+- Cloud Computing
 
 Web Development
 
