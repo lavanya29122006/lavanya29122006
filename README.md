@@ -73,7 +73,9 @@ Urban Traffic Simulation| Data analytics project
 
 🤝 Connect With Me
 
-- GitHub: "@lavanya29122006" (https://github.com/lavanya29122006)
+- 💼 LinkedIn: [My LinkedIn Profile](YOUR_LINKEDIN_URL)
+- 💻 GitHub: [Lavanya](https://github.com/lavanya29122006)
+- 🧩 LeetCode: [Lavanya](https://leetcode.com/u/lav_291206/)
 
 ---
 
