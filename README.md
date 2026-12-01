@@ -73,10 +73,17 @@ Urban Traffic Simulation| Data analytics project
 
 🤝 Connect With Me
 
-- 💼 LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/lavanyagnanavel/)
-- 💻 GitHub: [Lavanya](https://github.com/lavanya29122006)
-- 🧩 LeetCode: [Lavanya](https://leetcode.com/u/lav_291206/)
-
+<p align="center">
+  <a href="https://www.linkedin.com/in/lavanyagnanavel/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://leetcode.com/u/lav_291206/">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode" />
+  </a>
+  <a href="https://github.com/lavanya29122006">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
 ---
 
 ⭐ Always learning. Always building. Always improving.
