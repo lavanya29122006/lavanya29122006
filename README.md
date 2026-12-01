@@ -59,6 +59,16 @@ Urban Traffic Simulation| Data analytics project
 - Learning through hands-on projects.
 - Continuously improving my technical skills.
 
+  ---
+
+💻 Coding Profiles
+
+<p align="center">
+  <a href="https://leetcode.com/u/lav_291206/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+</p>
+
 ---
 
 🤝 Connect With Me
